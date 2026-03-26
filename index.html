@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panuwat Khodanu - Portfolio</title>
+    <style>
+      :root {
+        --primary-color: #2c3e50;
+        --secondary-color: #3498db;
+        --text-color: #333;
+        --bg-color: #f8f9fa;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+        color: var(--text-color);
+        background-color: var(--bg-color);
+      }
+
+      header {
+        background-color: var(--primary-color);
+        color: white;
+        padding: 4rem 2rem;
+        text-align: center;
+      }
+
+      header h1 {
+        margin: 0;
+        font-size: 2.5rem;
+      }
+
+      header p {
+        font-size: 1.2rem;
+        margin-top: 10px;
+        color: #ecf0f1;
+      }
+
+      nav {
+        background: #fff;
+        padding: 1rem;
+        position: sticky;
+        top: 0;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        z-index: 100;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: var(--primary-color);
+        margin: 0 15px;
+        font-weight: bold;
+        transition: color 0.3s;
+      }
+
+      nav a:hover {
+        color: var(--secondary-color);
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 2rem;
+      }
+
+      section {
+        margin-bottom: 3rem;
+        background: white;
+        padding: 2rem;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+      }
+
+      h2 {
+        color: var(--primary-color);
+        border-bottom: 2px solid var(--secondary-color);
+        padding-bottom: 0.5rem;
+        margin-top: 0;
+      }
+
+      .job,
+      .education {
+        margin-bottom: 1.5rem;
+      }
+
+      .job h3,
+      .education h3 {
+        margin: 0;
+        color: var(--primary-color);
+      }
+
+      .date {
+        color: #7f8c8d;
+        font-size: 0.9rem;
+        font-style: italic;
+        margin-bottom: 10px;
+      }
+
+      .skills-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .skill-tag {
+        background: var(--secondary-color);
+        color: white;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-size: 0.9rem;
+      }
+
+      footer {
+        text-align: center;
+        padding: 2rem;
+        background: var(--primary-color);
+        color: white;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Panuwat Khodanu</h1>
+      <p>Engineer | Computer Engineering Master's Student</p>
+    </header>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          I am an Engineering professional currently working at Mahidol
+          University in the Chemical Engineering Faculty. With a strong
+          foundation in Avionics and a passion for technology, I am currently
+          pursuing a Master's degree in Computer Engineering. I thrive on
+          critical thinking, problem-solving, and continuous learning.
+        </p>
+      </section>
+
+      <section id="experience">
+        <h2>Work Experience</h2>
+
+        <div class="job">
+          <h3>Engineer - Mahidol University</h3>
+          <div class="date">Nakhon Pathom, Thailand | March 2025 - Present</div>
+          <ul>
+            <li>
+              Install, inspect, repair, and maintain equipment and materials
+              used in teaching and learning for the Chemical Engineering
+              Program.
+            </li>
+            <li>
+              Analyze engineering data, plan multi-disciplinary engineering
+              projects, and conduct research.
+            </li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>
+            Aviation Electronic Technician - Civil Aviation Training Center
+          </h3>
+          <div class="date">Bangkok, Thailand | Nov 2019 - Nov 2022</div>
+          <ul>
+            <li>
+              Provided technical support for teaching, training, and laboratory
+              experiments.
+            </li>
+            <li>
+              Served as a teacher's assistant in Computer programming for
+              engineering applications.
+            </li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Aircraft Mechanic (Intern) - Thai Lion Air</h3>
+          <div class="date">Bangkok, Thailand | Jun 2018 - Oct 2018</div>
+          <ul>
+            <li>
+              Completed repairs and maintenance work, including servicing
+              aircraft and installing wheels and brakes.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+
+        <div class="education">
+          <h3>Master's Degree in Computer Engineering</h3>
+          <p>
+            Mahidol University, Nakhon Pathom | Aug 2025 - Present (Expected
+            2027)
+          </p>
+        </div>
+
+        <div class="education">
+          <h3>Bachelor's Degree in Avionics Engineering</h3>
+          <p>Civil Aviation Training Center, Bangkok | Jul 2019 - May 2022</p>
+        </div>
+
+        <div class="education">
+          <h3>Study & Language Learning</h3>
+          <p>
+            National Taiwan Normal University (Mandarin) & National Dong Hwa
+            University (Computer Science) | Jan 2023 - Feb 2024
+          </p>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Skills & Technologies</h2>
+        <div class="skills-grid">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">R</span>
+          <span class="skill-tag">Node-RED</span>
+          <span class="skill-tag">Cybersecurity</span>
+          <span class="skill-tag">Digital Forensics</span>
+          <span class="skill-tag">Data Analysis</span>
+          <span class="skill-tag">Troubleshooting</span>
+          <span class="skill-tag">Avionics</span>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>
+          I am currently based in Nakhon Pathom/Bangkok and always open to
+          discussing new opportunities or engineering projects.
+        </p>
+        <ul>
+          <li><strong>Email:</strong> khodanu.panuwat@gmail.com</li>
+          <li><strong>Phone:</strong> +66 (0)93 764 6252</li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Panuwat Khodanu. Built with GitHub Pages.</p>
+    </footer>
+
+    <script>
+      // Simple script to highlight navigation links on click
+      document.querySelectorAll("nav a").forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          document
+            .querySelectorAll("nav a")
+            .forEach((a) => (a.style.color = ""));
+          this.style.color = "var(--secondary-color)";
+        });
+      });
+    </script>
+  </body>
+</html>
